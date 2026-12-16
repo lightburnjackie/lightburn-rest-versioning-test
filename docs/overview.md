@@ -170,3 +170,6 @@ always mm and mm/s. See [Cut settings](cut-settings.md#units).
 - [Cut settings](cut-settings.md) — read and change layer / operation settings
 - [API reference](api-reference.md) — every endpoint
 - [Versioning](versioning.md) — how the API will evolve
+
+!!! note "Test marker"
+    This paragraph is a fix made only in 1.0.
